@@ -6,14 +6,6 @@
  },
  "decisions": [
   {
-   "ts": "2026-11-14T13:32:00+01:00",
-   "price": 1.938,
-   "kind": "wait",
-   "saving": 0.0738,
-   "target": "2026-11-14T22:00:00+01:00",
-   "evaluated": "zu wenige Messungen"
-  },
-  {
    "ts": "2026-11-14T14:00:00+01:00",
    "price": 1.938,
    "kind": "wait",
@@ -1292,18 +1284,15 @@
    "price": 1.759,
    "kind": "now",
    "saving": 0.023
+  },
+  {
+   "ts": "2026-11-28T14:00:00+01:00",
+   "price": 1.769,
+   "kind": "now",
+   "saving": 0.067
   }
  ],
  "journal": [
-  {
-   "ts": "2026-11-08T07:16:00+01:00",
-   "kind": "push",
-   "title": "Super E5 günstig: 1,919 €",
-   "text": "Aral, Kurfuerstendamm 128, Berlin, Umweg ca. 2 km, spart netto 0,73 € pro Tankfüllung.",
-   "reasoning": "Regelbasiert: günstige Phase: Preis unter der gelernten Schwelle.",
-   "source": "Regeln",
-   "price": 1.899
-  },
   {
    "ts": "2026-11-09T03:00:00+01:00",
    "kind": "gelernt",
@@ -1630,6 +1619,15 @@
    "reasoning": "Regelbasiert: günstige Phase: Preis unter der gelernten Schwelle.",
    "source": "Regeln",
    "price": 1.759
+  },
+  {
+   "ts": "2026-11-28T14:00:00+01:00",
+   "kind": "push",
+   "title": "Super E5 günstig: 1,939 €",
+   "text": "Star, Königin-Luise-Straße 22a, Berlin, Umweg ca. 6 km, spart netto 7,46 € pro Tankfüllung.",
+   "reasoning": "Regelbasiert: günstige Phase: Preis unter der gelernten Schwelle.",
+   "source": "Regeln",
+   "price": 1.769
   }
  ],
  "last_learn": "2026-11-28"
