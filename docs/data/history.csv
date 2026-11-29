@@ -1,5 +1,4 @@
 ts,min,p25,median,count,cheapest_id,cheapest
-2026-11-15T08:00:00+01:00,1.869,1.879,1.899,180,e75cdbaa-4847-4358-b6f6-dd0aea283bb8,"Sprint, Mecklenburgische Str. 76, Berlin"
 2026-11-15T10:00:00+01:00,1.869,1.879,1.889,195,e75cdbaa-4847-4358-b6f6-dd0aea283bb8,"Sprint, Mecklenburgische Str. 76, Berlin"
 2026-11-15T11:23:00+01:00,1.869,1.879,1.889,195,e75cdbaa-4847-4358-b6f6-dd0aea283bb8,"Sprint, Mecklenburgische Str. 76, Berlin"
 2026-11-15T11:24:00+01:00,1.869,1.879,1.889,195,e75cdbaa-4847-4358-b6f6-dd0aea283bb8,"Sprint, Mecklenburgische Str. 76, Berlin"
@@ -211,3 +210,4 @@ ts,min,p25,median,count,cheapest_id,cheapest
 2026-11-29T03:01:00+01:00,1.769,1.779,1.789,101,e75cdbaa-4847-4358-b6f6-dd0aea283bb8,"Sprint, Mecklenburgische Str. 76, Berlin"
 2026-11-29T06:00:00+01:00,1.769,1.779,1.789,145,e75cdbaa-4847-4358-b6f6-dd0aea283bb8,"Sprint, Mecklenburgische Str. 76, Berlin"
 2026-11-29T08:00:00+01:00,1.769,1.779,1.789,194,e75cdbaa-4847-4358-b6f6-dd0aea283bb8,"Sprint, Mecklenburgische Str. 76, Berlin"
+2026-11-29T10:00:00+01:00,1.759,1.769,1.779,195,005056ba-7cb6-1ee5-b791-639597361b11,"ORLEN Express, Otto-Suhr-Allee 132, Berlin"
