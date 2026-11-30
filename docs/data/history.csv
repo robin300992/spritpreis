@@ -1,5 +1,4 @@
 ts,min,p25,median,count,cheapest_id,cheapest
-2026-11-16T10:00:00+01:00,1.859,1.879,1.889,198,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
 2026-11-16T11:00:00+01:00,1.849,1.879,1.889,198,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
 2026-11-16T12:00:00+01:00,1.849,1.869,1.889,198,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
 2026-11-16T14:00:00+01:00,1.889,2.169,2.179,198,0591a60a-a167-4cc5-a200-c21d4a1e698e,"Shell, Berliner Str. 83, Berlin"
@@ -208,3 +207,4 @@ ts,min,p25,median,count,cheapest_id,cheapest
 2026-11-30T06:00:00+01:00,1.769,1.789,1.819,191,005056ba-7cb6-1ed2-bceb-6e844f9e6d20,"Star, Königin-Luise-Straße 22a, Berlin"
 2026-11-30T08:00:00+01:00,1.759,1.779,1.819,198,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
 2026-11-30T10:00:00+01:00,1.749,1.779,1.799,198,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
+2026-11-30T10:46:00+01:00,1.749,1.779,1.789,198,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
