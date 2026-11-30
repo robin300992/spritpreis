@@ -6,14 +6,6 @@
  },
  "decisions": [
   {
-   "ts": "2026-11-16T16:00:00+01:00",
-   "price": 1.899,
-   "kind": "wait",
-   "saving": 0.0831,
-   "target": "2026-11-16T22:00:00+01:00",
-   "evaluated": "zu wenige Messungen"
-  },
-  {
    "ts": "2026-11-16T19:08:00+01:00",
    "price": 1.889,
    "kind": "wait",
@@ -1222,7 +1214,8 @@
    "price": 1.769,
    "kind": "wait",
    "saving": 0.0167,
-   "target": "2026-11-30T11:00:00+01:00"
+   "target": "2026-11-30T11:00:00+01:00",
+   "evaluated": "zu wenige Messungen"
   },
   {
    "ts": "2026-11-30T08:00:00+01:00",
@@ -1261,15 +1254,15 @@
    "kind": "wait",
    "saving": 0.0533,
    "target": "2026-11-30T22:00:00+01:00"
+  },
+  {
+   "ts": "2026-11-30T18:00:00+01:00",
+   "price": 1.749,
+   "kind": "now",
+   "saving": 0.0376
   }
  ],
  "journal": [
-  {
-   "ts": "2026-11-10T03:18:00+01:00",
-   "kind": "gelernt",
-   "title": "Regeln angepasst",
-   "text": "Tatsächliche Ersparnis beim Warten lag bei 131% der Prognose: Prognose-Korrektur 111 % → 121 %."
-  },
   {
    "ts": "2026-11-10T07:22:00+01:00",
    "kind": "push",
@@ -1602,6 +1595,15 @@
    "reasoning": "Regelbasiert: günstige Phase: Preis unter der gelernten Schwelle.",
    "source": "Regeln",
    "price": 1.759
+  },
+  {
+   "ts": "2026-11-30T18:00:00+01:00",
+   "kind": "push",
+   "title": "Super E5 günstig: 1,759 €",
+   "text": "Bavaria Petrol, Heilbronner Straße 14-15, Berlin, Umweg ca. 4 km, spart netto 2,42 € pro Tankfüllung.",
+   "reasoning": "Regelbasiert: günstige Phase: Preis unter der gelernten Schwelle.",
+   "source": "Regeln",
+   "price": 1.749
   }
  ],
  "last_learn": "2026-11-30"
