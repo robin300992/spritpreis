@@ -210,3 +210,4 @@ ts,min,p25,median,count,cheapest_id,cheapest
 2026-12-01T12:00:00+01:00,1.749,1.769,1.769,198,005056ba-7cb6-1ee5-b791-639597361b11,"ORLEN Express, Otto-Suhr-Allee 132, Berlin"
 2026-12-01T12:11:00+01:00,1.769,2.129,2.139,198,641cc770-8daa-44bd-89cb-2d34e10cb872,"TotalEnergies, Argentinische Allee 49, Berlin"
 2026-12-01T12:43:00+01:00,1.769,2.119,2.139,198,641cc770-8daa-44bd-89cb-2d34e10cb872,"TotalEnergies, Argentinische Allee 49, Berlin"
+2026-12-01T14:00:00+01:00,1.759,1.829,1.954,198,005056ba-7cb6-1ee5-b791-639597361b11,"ORLEN Express, Otto-Suhr-Allee 132, Berlin"
