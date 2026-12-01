@@ -1,6 +1,4 @@
 ts,min,p25,median,count,cheapest_id,cheapest
-2026-11-17T18:00:00+01:00,1.829,1.869,1.889,196,05122edf-dc87-4f5c-adc7-1b74dcb2fba1,"Kaufland, Döberitzer Weg 3, Dallgow-Döberitz"
-2026-11-17T18:49:00+01:00,1.829,1.859,1.874,196,005056ba-7cb6-1ee5-b791-639597361b11,"ORLEN Express, Otto-Suhr-Allee 132, Berlin"
 2026-11-17T20:00:00+01:00,1.829,1.859,1.869,196,005056ba-7cb6-1ee5-b791-639597361b11,"ORLEN Express, Otto-Suhr-Allee 132, Berlin"
 2026-11-17T22:00:00+01:00,1.829,1.859,1.869,188,005056ba-7cb6-1ee5-b791-639597361b11,"ORLEN Express, Otto-Suhr-Allee 132, Berlin"
 2026-11-17T23:34:00+01:00,1.839,1.859,1.869,103,005056ba-7cb6-1ed2-bceb-6d89eb120d20,"Star, Kaiser-Friedrich-Straße 102, Berlin"
@@ -210,3 +208,4 @@ ts,min,p25,median,count,cheapest_id,cheapest
 2026-12-01T14:00:00+01:00,1.759,1.829,1.954,198,005056ba-7cb6-1ee5-b791-639597361b11,"ORLEN Express, Otto-Suhr-Allee 132, Berlin"
 2026-12-01T16:00:00+01:00,1.759,1.779,1.789,198,005056ba-7cb6-1ee5-b791-639597361b11,"ORLEN Express, Otto-Suhr-Allee 132, Berlin"
 2026-12-01T18:00:00+01:00,1.749,1.769,1.779,197,005056ba-7cb6-1ee5-b791-639597361b11,"ORLEN Express, Otto-Suhr-Allee 132, Berlin"
+2026-12-01T20:00:00+01:00,1.749,1.769,1.769,197,005056ba-7cb6-1ee5-b791-639597361b11,"ORLEN Express, Otto-Suhr-Allee 132, Berlin"
