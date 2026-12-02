@@ -250,7 +250,10 @@ def detour_options(stations, cfg):
             "is_nearest": s["id"] == near["id"],
         })
     out.sort(key=lambda o: -o["net_saving"])
-    return out[:5]
+    top = out[:5]
+    if not any(o["is_nearest"] for o in top):      # nächstgelegene als Vergleich immer behalten
+        top = out[:4] + [o for o in out if o["is_nearest"]]
+    return top
 
 
 # ---------------------------------------------------------------- Entscheiden
@@ -350,7 +353,7 @@ def rule_decision(context):
     best = context["options"][0] if context["options"] else None
     if not best:
         return {"notify": False, "reasoning": "keine Tankstelle verfügbar"}
-    pick = best if best["net_saving"] >= 0.5 else next(o for o in context["options"] if o["is_nearest"])
+    pick = best if best["net_saving"] >= 0.5 else next((o for o in context["options"] if o["is_nearest"]), best)
     saved = f"{pick['net_saving']:.2f}".replace(".", ",")
     detour = (f", Umweg ca. {max(1, round(pick['extra_km']))} km, spart netto {saved} € pro Tankfüllung"
               if not pick["is_nearest"] else ", nächstgelegene Tankstelle")
