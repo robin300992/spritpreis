@@ -7,6 +7,9 @@ import csv
 import json
 import os
 import statistics
+import time
+import traceback
+import urllib.error
 import urllib.parse
 import urllib.request
 from collections import Counter, defaultdict
@@ -26,6 +29,7 @@ LUECKE_MAX_H = 8   # fehlende Stunden bis zu dieser Länge aus den Nachbarstunde
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "docs" / "data"
 HISTORY = DATA / "history.csv"
+FEHLER = ROOT / "state" / "fehler.json"   # je Fehlerart: Tag der letzten Fehler-Push
 FIELDS = ["ts", "min", "p25", "median", "count", "cheapest_id", "cheapest"]
 
 
@@ -49,8 +53,16 @@ def fetch_stations():
         f"{API}?{urllib.parse.urlencode(params)}",
         headers={"User-Agent": "spritpreis-tracker/1.0"},
     )
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        payload = json.load(resp)
+    for versuch in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                payload = json.load(resp)
+            break
+        except (TimeoutError, urllib.error.URLError) as e:
+            if versuch == 2 or (isinstance(e, urllib.error.HTTPError) and e.code < 500):
+                raise
+            print(f"Tankerkönig nicht erreichbar (Versuch {versuch + 1}/3): {e}")
+            time.sleep(10 * (versuch + 1))
     if not payload.get("ok"):
         raise SystemExit(f"Tankerkönig meldet: {payload.get('message', 'unbekannter Fehler')}")
     stations = [
@@ -208,5 +220,33 @@ def main():
     print(f"{now:%d.%m.%Y %H:%M}: {len(stations)} offen, günstigste {cheapest}, Verlauf {len(rows)} Messungen")
 
 
+def fehler_melden(e):
+    """Absturz per Push melden (je Fehlerart höchstens einmal am Tag) statt GitHub-Fehlerlauf mit E-Mail."""
+    traceback.print_exc()
+    art = f"{type(e).__name__}: {e}".strip().rstrip(":")[:200]
+    heute = datetime.now(TZ).date().isoformat()
+    try:
+        gemeldet = json.loads(FEHLER.read_text(encoding="utf-8"))
+    except Exception:
+        gemeldet = {}
+    if gemeldet.get(art) == heute:
+        print("Fehler wurde heute schon gemeldet:", art)
+        return
+    try:
+        agent.push("Spritpreis-Agent: Fehler",
+                   f"{art}\nBis zum nächsten erfolgreichen Lauf zeigt die Seite die letzten Preise.",
+                   agent.load_config())
+    except Exception as e2:
+        print("Auch der Fehler-Push ging nicht:", e2)
+        raise SystemExit(1)   # dann wenigstens die Fehlermeldung von GitHub
+    gemeldet = {k: v for k, v in gemeldet.items() if v == heute}
+    gemeldet[art] = heute
+    FEHLER.parent.mkdir(parents=True, exist_ok=True)
+    FEHLER.write_text(json.dumps(gemeldet, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except (Exception, SystemExit) as e:
+        fehler_melden(e)
