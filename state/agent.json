@@ -6,27 +6,6 @@
  },
  "decisions": [
   {
-   "ts": "2026-11-18T06:00:00+01:00",
-   "price": 1.839,
-   "kind": "now",
-   "saving": 0.0143,
-   "evaluated": "zu wenige Messungen"
-  },
-  {
-   "ts": "2026-11-18T08:00:00+01:00",
-   "price": 1.829,
-   "kind": "now",
-   "saving": 0.0038,
-   "evaluated": "zu wenige Messungen"
-  },
-  {
-   "ts": "2026-11-18T10:00:00+01:00",
-   "price": 1.829,
-   "kind": "now",
-   "saving": -0.0017,
-   "evaluated": "zu wenige Messungen"
-  },
-  {
    "ts": "2026-11-18T11:00:00+01:00",
    "price": 1.829,
    "kind": "now",
@@ -1224,28 +1203,30 @@
    "ts": "2026-12-01T20:00:00+01:00",
    "price": 1.749,
    "kind": "now",
-   "saving": 0.0195
+   "saving": 0.0195,
+   "evaluated": "zu wenige Messungen"
   },
   {
    "ts": "2026-12-01T22:00:00+01:00",
    "price": 1.749,
    "kind": "now",
-   "saving": -0.0033
+   "saving": -0.0033,
+   "evaluated": "zu wenige Messungen"
   },
   {
    "ts": "2026-12-02T06:00:00+01:00",
    "price": 1.749,
    "kind": "now",
    "saving": 0.0135
+  },
+  {
+   "ts": "2026-12-02T10:11:00+01:00",
+   "price": 1.749,
+   "kind": "now",
+   "saving": 0.0047
   }
  ],
  "journal": [
-  {
-   "ts": "2026-11-11T03:16:00+01:00",
-   "kind": "gelernt",
-   "title": "Regeln angepasst",
-   "text": "Tatsächliche Ersparnis beim Warten lag bei 145% der Prognose: Prognose-Korrektur 121 % → 138 %."
-  },
   {
    "ts": "2026-11-11T10:44:00+01:00",
    "kind": "push",
@@ -1581,6 +1562,15 @@
    "reasoning": "Regelbasiert: günstige Phase: Preis unter der gelernten Schwelle.",
    "source": "Regeln",
    "price": 1.759
+  },
+  {
+   "ts": "2026-12-02T10:11:00+01:00",
+   "kind": "push",
+   "title": "Super E5 günstig: 1,779 €",
+   "text": "Aral, Hohenzollerndamm 97, Berlin, nächstgelegene Tankstelle.",
+   "reasoning": "Regelbasiert: günstige Phase: Preis unter der gelernten Schwelle.",
+   "source": "Regeln",
+   "price": 1.749
   }
  ],
  "last_learn": "2026-12-02"
