@@ -1,5 +1,4 @@
 ts,min,p25,median,count,cheapest_id,cheapest
-2026-11-19T16:00:00+01:00,1.869,1.899,2.019,198,e1a15081-25af-9107-e040-0b0a3dfe563c,"Hem, Saatwinkler Damm 62, Berlin"
 2026-11-19T18:00:00+01:00,1.839,1.859,1.879,197,005056ba-7cb6-1ee5-b791-639597361b11,"ORLEN Express, Otto-Suhr-Allee 132, Berlin"
 2026-11-19T20:00:00+01:00,1.799,1.849,1.849,197,005056ba-7cb6-1ee5-b791-639597361b11,"ORLEN Express, Otto-Suhr-Allee 132, Berlin"
 2026-11-19T21:48:00+01:00,1.789,1.839,1.849,189,005056ba-7cb6-1ee5-b791-639597361b11,"ORLEN Express, Otto-Suhr-Allee 132, Berlin"
@@ -206,3 +205,4 @@ ts,min,p25,median,count,cheapest_id,cheapest
 2026-12-03T12:59:00+01:00,1.779,2.099,2.139,198,474e5046-deaf-4f9b-9a32-9797b778f047,"TotalEnergies, Margarete-Sommer-Str. 2, Berlin"
 2026-12-03T14:00:00+01:00,1.779,2.089,2.099,198,474e5046-deaf-4f9b-9a32-9797b778f047,"TotalEnergies, Margarete-Sommer-Str. 2, Berlin"
 2026-12-03T16:00:00+01:00,1.769,1.939,1.969,198,1c4f126b-1f3c-4b38-9692-05c400ea8e61,"Sprint, Kniprodestr. 25, Berlin"
+2026-12-03T18:00:00+01:00,1.769,1.809,1.879,197,1c4f126b-1f3c-4b38-9692-05c400ea8e61,"Sprint, Kniprodestr. 25, Berlin"
