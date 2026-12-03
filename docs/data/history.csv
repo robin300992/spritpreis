@@ -1,6 +1,4 @@
 ts,min,p25,median,count,cheapest_id,cheapest
-2026-11-19T20:00:00+01:00,1.799,1.849,1.849,197,005056ba-7cb6-1ee5-b791-639597361b11,"ORLEN Express, Otto-Suhr-Allee 132, Berlin"
-2026-11-19T21:48:00+01:00,1.789,1.839,1.849,189,005056ba-7cb6-1ee5-b791-639597361b11,"ORLEN Express, Otto-Suhr-Allee 132, Berlin"
 2026-11-19T22:00:00+01:00,1.789,1.839,1.849,189,005056ba-7cb6-1ee5-b791-639597361b11,"ORLEN Express, Otto-Suhr-Allee 132, Berlin"
 2026-11-20T02:55:00+01:00,1.789,1.849,1.859,103,f3c0c60e-7709-486b-a7d8-eea21ad0c2d9,"Sb, Fraunhofer Straße 33-36, Berlin"
 2026-11-20T06:00:00+01:00,1.789,1.849,1.849,130,f3c0c60e-7709-486b-a7d8-eea21ad0c2d9,"Sb, Fraunhofer Straße 33-36, Berlin"
@@ -206,3 +204,4 @@ ts,min,p25,median,count,cheapest_id,cheapest
 2026-12-03T16:00:00+01:00,1.769,1.939,1.969,198,1c4f126b-1f3c-4b38-9692-05c400ea8e61,"Sprint, Kniprodestr. 25, Berlin"
 2026-12-03T18:00:00+01:00,1.769,1.809,1.879,197,1c4f126b-1f3c-4b38-9692-05c400ea8e61,"Sprint, Kniprodestr. 25, Berlin"
 2026-12-03T20:00:00+01:00,1.769,1.799,1.809,197,e1a15081-257b-9107-e040-0b0a3dfe563c,"Hem, Straße vor Schönholz 3, Berlin"
+2026-12-03T22:00:00+01:00,1.769,1.799,1.809,189,2d3cf56e-d3a7-4d3f-9469-d1ba249a2fe3,"Sprint, Residenzstr. 79, Berlin"
