@@ -6,13 +6,6 @@
  },
  "decisions": [
   {
-   "ts": "2026-11-20T08:00:00+01:00",
-   "price": 1.789,
-   "kind": "now",
-   "saving": 0.0011,
-   "evaluated": "zu wenige Messungen"
-  },
-  {
    "ts": "2026-11-20T10:00:00+01:00",
    "price": 1.789,
    "kind": "now",
@@ -1173,7 +1166,8 @@
    "ts": "2026-12-03T22:00:00+01:00",
    "price": 1.769,
    "kind": "now",
-   "saving": 0.0033
+   "saving": 0.0033,
+   "evaluated": "zu wenige Messungen"
   },
   {
    "ts": "2026-12-04T06:00:00+01:00",
@@ -1187,18 +1181,15 @@
    "price": 1.769,
    "kind": "now",
    "saving": 0.0052
+  },
+  {
+   "ts": "2026-12-04T10:00:00+01:00",
+   "price": 1.749,
+   "kind": "now",
+   "saving": 0.0006
   }
  ],
  "journal": [
-  {
-   "ts": "2026-11-11T10:44:00+01:00",
-   "kind": "push",
-   "title": "Super E5 günstig: 1,889 €",
-   "text": "Sprint, Mecklenburgische Str. 76, Berlin, Umweg ca. 5 km, spart netto 1,12 € pro Tankfüllung.",
-   "reasoning": "Regelbasiert: günstige Phase: Preis unter der gelernten Schwelle; neuer 7-Tage-Tiefstpreis.",
-   "source": "Regeln",
-   "price": 1.879
-  },
   {
    "ts": "2026-11-11T18:28:00+01:00",
    "kind": "push",
@@ -1530,6 +1521,15 @@
    "ts": "2026-12-02T10:11:00+01:00",
    "kind": "push",
    "title": "Super E5 günstig: 1,779 €",
+   "text": "Aral, Hohenzollerndamm 97, Berlin, nächstgelegene Tankstelle.",
+   "reasoning": "Regelbasiert: günstige Phase: Preis unter der gelernten Schwelle.",
+   "source": "Regeln",
+   "price": 1.749
+  },
+  {
+   "ts": "2026-12-04T10:00:00+01:00",
+   "kind": "push",
+   "title": "Super E5 günstig: 1,819 €",
    "text": "Aral, Hohenzollerndamm 97, Berlin, nächstgelegene Tankstelle.",
    "reasoning": "Regelbasiert: günstige Phase: Preis unter der gelernten Schwelle.",
    "source": "Regeln",
