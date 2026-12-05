@@ -1,6 +1,4 @@
 ts,min,p25,median,count,cheapest_id,cheapest
-2026-11-21T16:00:00+01:00,1.819,1.859,1.969,197,641cc770-8daa-44bd-89cb-2d34e10cb872,"TotalEnergies, Argentinische Allee 49, Berlin"
-2026-11-21T16:34:00+01:00,1.809,1.849,1.899,197,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
 2026-11-21T18:00:00+01:00,1.809,1.839,1.869,197,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
 2026-11-21T20:00:00+01:00,1.809,1.829,1.849,197,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
 2026-11-21T22:00:00+01:00,1.809,1.829,1.849,189,e299aecc-2b21-4891-9f18-0056139bcb81,"Sprint, Potsdamer Str. 11, Berlin"
@@ -205,3 +203,4 @@ ts,min,p25,median,count,cheapest_id,cheapest
 2026-12-05T14:00:00+01:00,1.808,2.059,2.069,197,12e6b614-87d4-4413-afd2-7dd783505ee8,"Hans Engelke Energie OHG, Tempelhofer Weg 10, Berlin"
 2026-12-05T14:52:00+01:00,1.808,1.979,2.039,197,12e6b614-87d4-4413-afd2-7dd783505ee8,"Hans Engelke Energie OHG, Tempelhofer Weg 10, Berlin"
 2026-12-05T16:00:00+01:00,1.808,1.919,1.969,197,12e6b614-87d4-4413-afd2-7dd783505ee8,"Hans Engelke Energie OHG, Tempelhofer Weg 10, Berlin"
+2026-12-05T18:00:00+01:00,1.779,1.869,1.899,197,dea1b192-e5ff-4d70-9791-689ef5c65247,"Sprint, Grüner Weg 75, Berlin"
