@@ -1,5 +1,4 @@
 ts,min,p25,median,count,cheapest_id,cheapest
-2026-11-21T06:00:00+01:00,1.819,1.849,1.869,112,0161d940-ebc3-4b74-a513-89322bef9e76,"Q1, Mariendorfer Damm 11-13, Berlin"
 2026-11-21T08:00:00+01:00,1.809,1.829,1.859,191,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
 2026-11-21T08:24:00+01:00,1.809,1.829,1.859,197,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
 2026-11-21T10:00:00+01:00,1.809,1.829,1.839,197,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
@@ -205,3 +204,4 @@ ts,min,p25,median,count,cheapest_id,cheapest
 2026-12-05T00:29:00+01:00,1.779,1.799,1.809,103,67978117-35b5-4089-a53a-9121ccfbb653,"Sprint, Reuter Str. 18-19, Berlin"
 2026-12-05T05:42:00+01:00,1.779,1.799,1.809,112,67978117-35b5-4089-a53a-9121ccfbb653,"Sprint, Reuter Str. 18-19, Berlin"
 2026-12-05T06:00:00+01:00,1.779,1.799,1.809,155,67978117-35b5-4089-a53a-9121ccfbb653,"Sprint, Reuter Str. 18-19, Berlin"
+2026-12-05T08:00:00+01:00,1.779,1.799,1.809,197,2d3cf56e-d3a7-4d3f-9469-d1ba249a2fe3,"Sprint, Residenzstr. 79, Berlin"
