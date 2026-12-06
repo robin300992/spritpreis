@@ -1,5 +1,4 @@
 ts,min,p25,median,count,cheapest_id,cheapest
-2026-11-22T10:01:00+01:00,1.809,1.829,1.849,195,e299aecc-2b21-4891-9f18-0056139bcb81,"Sprint, Potsdamer Str. 11, Berlin"
 2026-11-22T11:00:00+01:00,1.809,1.829,1.849,195,e299aecc-2b21-4891-9f18-0056139bcb81,"Sprint, Potsdamer Str. 11, Berlin"
 2026-11-22T11:30:00+01:00,1.809,1.829,1.849,195,e299aecc-2b21-4891-9f18-0056139bcb81,"Sprint, Potsdamer Str. 11, Berlin"
 2026-11-22T12:00:00+01:00,1.809,1.829,1.849,195,e299aecc-2b21-4891-9f18-0056139bcb81,"Sprint, Potsdamer Str. 11, Berlin"
@@ -204,3 +203,4 @@ ts,min,p25,median,count,cheapest_id,cheapest
 2026-12-06T06:00:00+01:00,1.769,1.799,1.809,145,67978117-35b5-4089-a53a-9121ccfbb653,"Sprint, Reuter Str. 18-19, Berlin"
 2026-12-06T08:00:00+01:00,1.769,1.799,1.809,194,2d3cf56e-d3a7-4d3f-9469-d1ba249a2fe3,"Sprint, Residenzstr. 79, Berlin"
 2026-12-06T10:00:00+01:00,1.769,1.789,1.799,195,2d3cf56e-d3a7-4d3f-9469-d1ba249a2fe3,"Sprint, Residenzstr. 79, Berlin"
+2026-12-06T11:00:00+01:00,1.769,1.789,1.799,195,2d3cf56e-d3a7-4d3f-9469-d1ba249a2fe3,"Sprint, Residenzstr. 79, Berlin"
