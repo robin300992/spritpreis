@@ -1,5 +1,4 @@
 ts,min,p25,median,count,cheapest_id,cheapest
-2026-11-22T12:00:00+01:00,1.809,1.829,1.849,195,e299aecc-2b21-4891-9f18-0056139bcb81,"Sprint, Potsdamer Str. 11, Berlin"
 2026-11-22T12:11:00+01:00,1.849,2.189,2.189,195,e1a15081-25af-9107-e040-0b0a3dfe563c,"Hem, Saatwinkler Damm 62, Berlin"
 2026-11-22T14:00:00+01:00,1.859,2.114,2.129,195,51d4b703-a095-1aa0-e100-80009459e03a,"Jet, Kurt-Schumacher-Damm 36, Berlin"
 2026-11-22T16:00:00+01:00,1.859,1.939,1.979,195,e1a15081-25af-9107-e040-0b0a3dfe563c,"Hem, Saatwinkler Damm 62, Berlin"
@@ -204,3 +203,4 @@ ts,min,p25,median,count,cheapest_id,cheapest
 2026-12-06T11:00:00+01:00,1.769,1.789,1.799,195,2d3cf56e-d3a7-4d3f-9469-d1ba249a2fe3,"Sprint, Residenzstr. 79, Berlin"
 2026-12-06T11:30:00+01:00,1.769,1.789,1.799,195,2d3cf56e-d3a7-4d3f-9469-d1ba249a2fe3,"Sprint, Residenzstr. 79, Berlin"
 2026-12-06T12:00:00+01:00,1.769,1.789,1.799,195,2d3cf56e-d3a7-4d3f-9469-d1ba249a2fe3,"Sprint, Residenzstr. 79, Berlin"
+2026-12-06T12:11:00+01:00,1.779,2.129,2.139,195,10ba80a5-b028-497c-b94e-8e247e487a12,"Sun, Oranienburger Strasse 181, Berlin"
