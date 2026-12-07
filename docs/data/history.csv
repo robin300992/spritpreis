@@ -1,5 +1,4 @@
 ts,min,p25,median,count,cheapest_id,cheapest
-2026-11-23T10:00:00+01:00,1.809,1.829,1.839,198,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
 2026-11-23T11:00:00+01:00,1.809,1.829,1.839,198,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
 2026-11-23T11:30:00+01:00,1.809,1.829,1.839,198,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
 2026-11-23T12:00:00+01:00,1.809,1.829,1.839,198,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
@@ -204,3 +203,4 @@ ts,min,p25,median,count,cheapest_id,cheapest
 2026-12-07T06:00:00+01:00,1.769,1.799,1.809,191,67978117-35b5-4089-a53a-9121ccfbb653,"Sprint, Reuter Str. 18-19, Berlin"
 2026-12-07T08:00:00+01:00,1.769,1.799,1.809,198,67978117-35b5-4089-a53a-9121ccfbb653,"Sprint, Reuter Str. 18-19, Berlin"
 2026-12-07T10:00:00+01:00,1.769,1.779,1.789,198,005056ba-7cb6-1ee5-b791-639597361b11,"ORLEN Express, Otto-Suhr-Allee 132, Berlin"
+2026-12-07T11:00:00+01:00,1.749,1.769,1.779,198,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"

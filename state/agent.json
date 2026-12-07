@@ -6,13 +6,6 @@
  },
  "decisions": [
   {
-   "ts": "2026-11-23T10:00:00+01:00",
-   "price": 1.809,
-   "kind": "now",
-   "saving": 0.0098,
-   "evaluated": "zu wenige Messungen"
-  },
-  {
    "ts": "2026-11-23T11:00:00+01:00",
    "price": 1.809,
    "kind": "now",
@@ -1184,18 +1177,15 @@
    "price": 1.769,
    "kind": "now",
    "saving": 0.0006
+  },
+  {
+   "ts": "2026-12-07T11:00:00+01:00",
+   "price": 1.749,
+   "kind": "now",
+   "saving": -0.0029
   }
  ],
  "journal": [
-  {
-   "ts": "2026-11-11T18:28:00+01:00",
-   "kind": "push",
-   "title": "Super E5 günstig: 1,849 €",
-   "text": "ORLEN Express, Otto-Suhr-Allee 132, Berlin, Umweg ca. 8 km, spart netto 1,62 € pro Tankfüllung.",
-   "reasoning": "Regelbasiert: günstige Phase: Preis unter der gelernten Schwelle; neuer 7-Tage-Tiefstpreis.",
-   "source": "Regeln",
-   "price": 1.849
-  },
   {
    "ts": "2026-11-12T05:18:00+01:00",
    "kind": "gelernt",
@@ -1528,6 +1518,15 @@
    "kind": "push",
    "title": "Super E5 günstig: 1,819 €",
    "text": "Aral, Hohenzollerndamm 97, Berlin, nächstgelegene Tankstelle.",
+   "reasoning": "Regelbasiert: günstige Phase: Preis unter der gelernten Schwelle.",
+   "source": "Regeln",
+   "price": 1.749
+  },
+  {
+   "ts": "2026-12-07T11:00:00+01:00",
+   "kind": "push",
+   "title": "Super E5 günstig: 1,759 €",
+   "text": "ORLEN Express, Otto-Suhr-Allee 132, Berlin, Umweg ca. 8 km, spart netto 1,18 € pro Tankfüllung.",
    "reasoning": "Regelbasiert: günstige Phase: Preis unter der gelernten Schwelle.",
    "source": "Regeln",
    "price": 1.749
