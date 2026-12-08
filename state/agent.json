@@ -6,13 +6,6 @@
  },
  "decisions": [
   {
-   "ts": "2026-11-24T08:00:00+01:00",
-   "price": 1.809,
-   "kind": "now",
-   "saving": -0.0003,
-   "evaluated": "zu wenige Messungen"
-  },
-  {
    "ts": "2026-11-24T10:00:00+01:00",
    "price": 1.809,
    "kind": "now",
@@ -1151,7 +1144,8 @@
    "ts": "2026-12-07T22:00:00+01:00",
    "price": 1.759,
    "kind": "now",
-   "saving": 0.0011
+   "saving": 0.0011,
+   "evaluated": "zu wenige Messungen"
   },
   {
    "ts": "2026-12-08T00:59:00+01:00",
@@ -1172,15 +1166,15 @@
    "price": 1.759,
    "kind": "now",
    "saving": 0.0093
+  },
+  {
+   "ts": "2026-12-08T10:00:00+01:00",
+   "price": 1.749,
+   "kind": "now",
+   "saving": 0.0024
   }
  ],
  "journal": [
-  {
-   "ts": "2026-11-12T05:18:00+01:00",
-   "kind": "gelernt",
-   "title": "Regeln angepasst",
-   "text": "Tatsächliche Ersparnis beim Warten lag bei 141% der Prognose: Prognose-Korrektur 138 % → 150 %."
-  },
   {
    "ts": "2026-11-12T14:06:00+01:00",
    "kind": "push",
@@ -1516,6 +1510,15 @@
    "kind": "push",
    "title": "Super E5 günstig: 1,759 €",
    "text": "ORLEN Express, Otto-Suhr-Allee 132, Berlin, Umweg ca. 8 km, spart netto 1,18 € pro Tankfüllung.",
+   "reasoning": "Regelbasiert: günstige Phase: Preis unter der gelernten Schwelle.",
+   "source": "Regeln",
+   "price": 1.749
+  },
+  {
+   "ts": "2026-12-08T10:00:00+01:00",
+   "kind": "push",
+   "title": "Super E5 günstig: 1,769 €",
+   "text": "Bavaria Petrol, Heilbronner Straße 14-15, Berlin, Umweg ca. 4 km, spart netto 0,92 € pro Tankfüllung.",
    "reasoning": "Regelbasiert: günstige Phase: Preis unter der gelernten Schwelle.",
    "source": "Regeln",
    "price": 1.749
