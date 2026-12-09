@@ -1142,7 +1142,8 @@
    "ts": "2026-12-08T23:07:00+01:00",
    "price": 1.739,
    "kind": "now",
-   "saving": 0.0078
+   "saving": 0.0078,
+   "evaluated": "zu wenige Messungen"
   },
   {
    "ts": "2026-12-09T06:00:00+01:00",
