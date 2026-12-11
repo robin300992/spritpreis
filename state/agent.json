@@ -6,13 +6,6 @@
  },
  "decisions": [
   {
-   "ts": "2026-11-27T08:00:00+01:00",
-   "price": 1.759,
-   "kind": "now",
-   "saving": 0.0043,
-   "evaluated": "zu wenige Messungen"
-  },
-  {
    "ts": "2026-11-27T10:00:00+01:00",
    "price": 1.759,
    "kind": "now",
@@ -1138,7 +1131,8 @@
    "price": 1.808,
    "kind": "wait",
    "saving": 0.019,
-   "target": "2026-12-11T10:00:00+01:00"
+   "target": "2026-12-11T10:00:00+01:00",
+   "evaluated": "zu wenige Messungen"
   },
   {
    "ts": "2026-12-11T04:20:00+01:00",
@@ -1160,18 +1154,15 @@
    "kind": "wait",
    "saving": 0.0128,
    "target": "2026-12-11T11:00:00+01:00"
+  },
+  {
+   "ts": "2026-12-11T10:00:00+01:00",
+   "price": 1.719,
+   "kind": "now",
+   "saving": 0.0024
   }
  ],
  "journal": [
-  {
-   "ts": "2026-11-14T10:26:00+01:00",
-   "kind": "push",
-   "title": "Super E5 günstig: 1,869 €",
-   "text": "Sprint, Mecklenburgische Str. 76, Berlin, Umweg ca. 5 km, spart netto 1,63 € pro Tankfüllung.",
-   "reasoning": "Regelbasiert: günstige Phase: Preis unter der gelernten Schwelle.",
-   "source": "Regeln",
-   "price": 1.859
-  },
   {
    "ts": "2026-11-14T20:00:00+01:00",
    "kind": "push",
@@ -1510,6 +1501,15 @@
    "reasoning": "Regelbasiert: günstige Phase: Preis unter der gelernten Schwelle.",
    "source": "Regeln",
    "price": 1.729
+  },
+  {
+   "ts": "2026-12-11T10:00:00+01:00",
+   "kind": "push",
+   "title": "Super E5 günstig: 1,749 €",
+   "text": "Star, Königin-Luise-Straße 22a, Berlin, Umweg ca. 6 km, spart netto 1,56 € pro Tankfüllung.",
+   "reasoning": "Regelbasiert: günstige Phase: Preis unter der gelernten Schwelle; neuer 7-Tage-Tiefstpreis.",
+   "source": "Regeln",
+   "price": 1.719
   }
  ],
  "last_learn": "2026-12-11"
