@@ -1,5 +1,4 @@
 ts,min,p25,median,count,cheapest_id,cheapest
-2026-11-28T11:30:00+01:00,1.759,1.779,1.789,197,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
 2026-11-28T12:00:00+01:00,1.759,1.779,1.789,197,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
 2026-11-28T12:11:00+01:00,1.789,2.139,2.149,197,e1a15081-25cc-9107-e040-0b0a3dfe563c,"Hem, Prenzlauer Promenade 68, Berlin"
 2026-11-28T14:00:00+01:00,1.769,1.999,2.069,197,9a0eb832-f276-47cb-92ed-5aa588da780e,"Sprint, Barnackufer 25, Berlin"
@@ -200,3 +199,4 @@ ts,min,p25,median,count,cheapest_id,cheapest
 2026-12-12T11:00:00+01:00,1.719,1.759,1.769,197,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
 2026-12-12T11:29:00+01:00,1.719,1.759,1.769,197,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
 2026-12-12T11:30:00+01:00,1.719,1.759,1.769,197,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
+2026-12-12T12:00:00+01:00,1.719,1.759,1.769,197,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
