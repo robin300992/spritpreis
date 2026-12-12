@@ -6,27 +6,6 @@
  },
  "decisions": [
   {
-   "ts": "2026-11-27T22:00:00+01:00",
-   "price": 1.759,
-   "kind": "now",
-   "saving": -0.0052,
-   "evaluated": "zu wenige Messungen"
-  },
-  {
-   "ts": "2026-11-27T23:39:00+01:00",
-   "price": 1.769,
-   "kind": "now",
-   "saving": -0.0006,
-   "evaluated": "zu wenige Messungen"
-  },
-  {
-   "ts": "2026-11-28T05:19:00+01:00",
-   "price": 1.769,
-   "kind": "now",
-   "saving": 0.0156,
-   "evaluated": "zu wenige Messungen"
-  },
-  {
    "ts": "2026-11-28T06:00:00+01:00",
    "price": 1.769,
    "kind": "now",
@@ -1108,31 +1087,36 @@
    "ts": "2026-12-11T11:00:00+01:00",
    "price": 1.719,
    "kind": "now",
-   "saving": -0.0131
+   "saving": -0.0131,
+   "evaluated": "zu wenige Messungen"
   },
   {
    "ts": "2026-12-11T12:00:00+01:00",
    "price": 1.719,
    "kind": "now",
-   "saving": -0.0078
+   "saving": -0.0078,
+   "evaluated": "zu wenige Messungen"
   },
   {
    "ts": "2026-12-11T14:00:00+01:00",
    "price": 1.729,
    "kind": "now",
-   "saving": 0.0442
+   "saving": 0.0442,
+   "evaluated": "zu wenige Messungen"
   },
   {
    "ts": "2026-12-11T16:00:00+01:00",
    "price": 1.729,
    "kind": "now",
-   "saving": 0.0411
+   "saving": 0.0411,
+   "evaluated": "zu wenige Messungen"
   },
   {
    "ts": "2026-12-11T18:00:00+01:00",
    "price": 1.729,
    "kind": "now",
-   "saving": 0.0189
+   "saving": 0.0189,
+   "evaluated": "zu wenige Messungen"
   },
   {
    "ts": "2026-12-11T20:00:00+01:00",
@@ -1145,6 +1129,12 @@
    "price": 1.719,
    "kind": "now",
    "saving": 0.0191
+  },
+  {
+   "ts": "2026-12-12T06:00:00+01:00",
+   "price": 1.729,
+   "kind": "now",
+   "saving": 0.0276
   }
  ],
  "journal": [
@@ -1497,5 +1487,5 @@
    "price": 1.729
   }
  ],
- "last_learn": "2026-12-11"
+ "last_learn": "2026-12-12"
 }
