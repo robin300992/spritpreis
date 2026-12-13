@@ -197,3 +197,4 @@ ts,min,p25,median,count,cheapest_id,cheapest
 2026-12-13T14:00:00+01:00,1.789,1.989,1.999,195,51863198-2987-48b8-aa2e-dd949bc403dc,"TotalEnergies, Bulgarische Str. 9, Berlin"
 2026-12-13T16:00:00+01:00,1.779,1.829,1.939,195,1c4f126b-1f3c-4b38-9692-05c400ea8e61,"Sprint, Kniprodestr. 25, Berlin"
 2026-12-13T17:13:00+01:00,1.779,1.799,1.829,195,e1a15081-257b-9107-e040-0b0a3dfe563c,"Hem, Straße vor Schönholz 3, Berlin"
+2026-12-13T18:00:00+01:00,1.779,1.789,1.809,195,e1a15081-2580-9107-e040-0b0a3dfe563c,"Hem, Attilastr. 124, Berlin"
