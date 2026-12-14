@@ -1,5 +1,4 @@
 ts,min,p25,median,count,cheapest_id,cheapest
-2026-11-30T08:00:00+01:00,1.759,1.779,1.819,198,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
 2026-11-30T10:00:00+01:00,1.749,1.779,1.799,198,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
 2026-11-30T10:46:00+01:00,1.749,1.779,1.789,198,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
 2026-11-30T11:00:00+01:00,1.749,1.779,1.789,198,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
@@ -197,3 +196,4 @@ ts,min,p25,median,count,cheapest_id,cheapest
 2026-12-14T06:00:00+01:00,1.729,1.769,1.779,191,005056ba-7cb6-1ed2-bceb-6dbab19bed20,"Star, Steglitzer Damm 77, Berlin"
 2026-12-14T07:33:00+01:00,1.719,1.769,1.779,198,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
 2026-12-14T08:00:00+01:00,1.719,1.769,1.779,198,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
+2026-12-14T10:00:00+01:00,1.719,1.761,1.779,198,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
