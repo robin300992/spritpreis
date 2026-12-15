@@ -1,6 +1,4 @@
 ts,min,p25,median,count,cheapest_id,cheapest
-2026-12-01T12:11:00+01:00,1.769,2.129,2.139,198,641cc770-8daa-44bd-89cb-2d34e10cb872,"TotalEnergies, Argentinische Allee 49, Berlin"
-2026-12-01T12:43:00+01:00,1.769,2.119,2.139,198,641cc770-8daa-44bd-89cb-2d34e10cb872,"TotalEnergies, Argentinische Allee 49, Berlin"
 2026-12-01T14:00:00+01:00,1.759,1.829,1.954,198,005056ba-7cb6-1ee5-b791-639597361b11,"ORLEN Express, Otto-Suhr-Allee 132, Berlin"
 2026-12-01T16:00:00+01:00,1.759,1.779,1.789,198,005056ba-7cb6-1ee5-b791-639597361b11,"ORLEN Express, Otto-Suhr-Allee 132, Berlin"
 2026-12-01T18:00:00+01:00,1.749,1.769,1.779,197,005056ba-7cb6-1ee5-b791-639597361b11,"ORLEN Express, Otto-Suhr-Allee 132, Berlin"
@@ -196,3 +194,4 @@ ts,min,p25,median,count,cheapest_id,cheapest
 2026-12-15T11:30:00+01:00,1.699,1.759,1.794,198,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
 2026-12-15T12:00:00+01:00,1.699,1.759,1.794,198,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
 2026-12-15T12:11:00+01:00,1.808,2.051,2.059,198,12e6b614-87d4-4413-afd2-7dd783505ee8,"Hans Engelke Energie OHG, Tempelhofer Weg 10, Berlin"
+2026-12-15T14:00:00+01:00,1.808,1.989,1.989,198,12e6b614-87d4-4413-afd2-7dd783505ee8,"Hans Engelke Energie OHG, Tempelhofer Weg 10, Berlin"
