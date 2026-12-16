@@ -1136,7 +1136,8 @@
    "price": 1.789,
    "kind": "wait",
    "saving": 0.0505,
-   "target": "2026-12-16T11:00:00+01:00"
+   "target": "2026-12-16T11:00:00+01:00",
+   "evaluated": "zu wenige Messungen"
   },
   {
    "ts": "2026-12-16T06:00:00+01:00",
