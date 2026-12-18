@@ -1,5 +1,4 @@
 ts,min,p25,median,count,cheapest_id,cheapest
-2026-12-04T18:00:00+01:00,1.808,1.869,1.889,197,12e6b614-87d4-4413-afd2-7dd783505ee8,"Hans Engelke Energie OHG, Tempelhofer Weg 10, Berlin"
 2026-12-04T20:00:00+01:00,1.779,1.809,1.839,197,67978117-35b5-4089-a53a-9121ccfbb653,"Sprint, Reuter Str. 18-19, Berlin"
 2026-12-04T22:00:00+01:00,1.779,1.799,1.809,189,67978117-35b5-4089-a53a-9121ccfbb653,"Sprint, Reuter Str. 18-19, Berlin"
 2026-12-05T00:29:00+01:00,1.779,1.799,1.809,103,67978117-35b5-4089-a53a-9121ccfbb653,"Sprint, Reuter Str. 18-19, Berlin"
@@ -202,3 +201,4 @@ ts,min,p25,median,count,cheapest_id,cheapest
 2026-12-18T16:00:00+01:00,1.759,1.809,1.879,197,05122edf-dc87-4f5c-adc7-1b74dcb2fba1,"Kaufland, Döberitzer Weg 3, Dallgow-Döberitz"
 2026-12-18T16:16:00+01:00,1.759,1.799,1.859,197,05122edf-dc87-4f5c-adc7-1b74dcb2fba1,"Kaufland, Döberitzer Weg 3, Dallgow-Döberitz"
 2026-12-18T18:00:00+01:00,1.749,1.789,1.819,196,05122edf-dc87-4f5c-adc7-1b74dcb2fba1,"Kaufland, Döberitzer Weg 3, Dallgow-Döberitz"
+2026-12-18T20:00:00+01:00,1.709,1.779,1.809,196,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
