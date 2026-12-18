@@ -6,14 +6,6 @@
  },
  "decisions": [
   {
-   "ts": "2026-12-04T06:00:00+01:00",
-   "price": 1.769,
-   "kind": "wait",
-   "saving": 0.0112,
-   "target": "2026-12-04T11:00:00+01:00",
-   "evaluated": "zu wenige Messungen"
-  },
-  {
    "ts": "2026-12-04T08:00:00+01:00",
    "price": 1.769,
    "kind": "now",
@@ -1155,7 +1147,8 @@
    "ts": "2026-12-17T20:00:00+01:00",
    "price": 1.699,
    "kind": "now",
-   "saving": 0.0241
+   "saving": 0.0241,
+   "evaluated": "zu wenige Messungen"
   },
   {
    "ts": "2026-12-17T22:00:00+01:00",
@@ -1183,15 +1176,15 @@
    "kind": "wait",
    "saving": 0.0555,
    "target": "2026-12-18T11:00:00+01:00"
+  },
+  {
+   "ts": "2026-12-18T08:00:00+01:00",
+   "price": 1.699,
+   "kind": "now",
+   "saving": 0.0288
   }
  ],
  "journal": [
-  {
-   "ts": "2026-11-22T06:00:00+01:00",
-   "kind": "gelernt",
-   "title": "Regeln angepasst",
-   "text": "„Jetzt tanken“ lag zu 90% richtig, Schwelle wird großzügiger: Günstig-Schwelle 12 % → 14 %."
-  },
   {
    "ts": "2026-11-22T08:00:00+01:00",
    "kind": "push",
@@ -1533,6 +1526,15 @@
    "kind": "push",
    "title": "Super E5 günstig: 1,749 €",
    "text": "Star, Königin-Luise-Straße 22a, Berlin, Umweg ca. 6 km, spart netto 9,56 € pro Tankfüllung.",
+   "reasoning": "Regelbasiert: günstige Phase: Preis unter der gelernten Schwelle.",
+   "source": "Regeln",
+   "price": 1.699
+  },
+  {
+   "ts": "2026-12-18T08:00:00+01:00",
+   "kind": "push",
+   "title": "Super E5 günstig: 1,749 €",
+   "text": "Star, Königin-Luise-Straße 22a, Berlin, Umweg ca. 6 km, spart netto 1,06 € pro Tankfüllung.",
    "reasoning": "Regelbasiert: günstige Phase: Preis unter der gelernten Schwelle.",
    "source": "Regeln",
    "price": 1.699
