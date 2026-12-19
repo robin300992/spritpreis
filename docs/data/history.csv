@@ -1,5 +1,4 @@
 ts,min,p25,median,count,cheapest_id,cheapest
-2026-12-05T18:00:00+01:00,1.779,1.869,1.899,197,dea1b192-e5ff-4d70-9791-689ef5c65247,"Sprint, Grüner Weg 75, Berlin"
 2026-12-05T20:00:00+01:00,1.769,1.808,1.819,197,67978117-35b5-4089-a53a-9121ccfbb653,"Sprint, Reuter Str. 18-19, Berlin"
 2026-12-05T20:30:00+01:00,1.769,1.799,1.809,195,67978117-35b5-4089-a53a-9121ccfbb653,"Sprint, Reuter Str. 18-19, Berlin"
 2026-12-05T22:00:00+01:00,1.769,1.799,1.809,189,67978117-35b5-4089-a53a-9121ccfbb653,"Sprint, Reuter Str. 18-19, Berlin"
@@ -204,3 +203,4 @@ ts,min,p25,median,count,cheapest_id,cheapest
 2026-12-19T15:22:00+01:00,1.739,1.829,1.869,196,c1d9c3c2-a6de-4111-8e63-81bee1189b50,"Aral, Vor dem Schlesischen Tor, Berlin"
 2026-12-19T16:00:00+01:00,1.739,1.809,1.829,196,c1d9c3c2-a6de-4111-8e63-81bee1189b50,"Aral, Vor dem Schlesischen Tor, Berlin"
 2026-12-19T18:00:00+01:00,1.739,1.779,1.799,196,c1d9c3c2-a6de-4111-8e63-81bee1189b50,"Aral, Vor dem Schlesischen Tor, Berlin"
+2026-12-19T19:39:00+01:00,1.709,1.769,1.779,196,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
