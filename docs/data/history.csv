@@ -1,5 +1,4 @@
 ts,min,p25,median,count,cheapest_id,cheapest
-2026-12-06T18:00:00+01:00,1.789,1.879,1.919,195,51d4b4e0-a095-1aa0-e100-80009459e03a,"Jet, Karl-Marx-Str. 259-263, Berlin"
 2026-12-06T20:00:00+01:00,1.769,1.808,1.819,195,67978117-35b5-4089-a53a-9121ccfbb653,"Sprint, Reuter Str. 18-19, Berlin"
 2026-12-06T20:31:00+01:00,1.769,1.799,1.809,193,67978117-35b5-4089-a53a-9121ccfbb653,"Sprint, Reuter Str. 18-19, Berlin"
 2026-12-06T22:00:00+01:00,1.769,1.799,1.809,187,67978117-35b5-4089-a53a-9121ccfbb653,"Sprint, Reuter Str. 18-19, Berlin"
@@ -205,3 +204,4 @@ ts,min,p25,median,count,cheapest_id,cheapest
 2026-12-20T14:00:00+01:00,1.808,1.969,1.979,194,12e6b614-87d4-4413-afd2-7dd783505ee8,"Hans Engelke Energie OHG, Tempelhofer Weg 10, Berlin"
 2026-12-20T16:00:00+01:00,1.749,1.849,1.919,194,e1a15081-25cc-9107-e040-0b0a3dfe563c,"Hem, Prenzlauer Promenade 68, Berlin"
 2026-12-20T17:04:00+01:00,1.749,1.809,1.854,194,e1a15081-257b-9107-e040-0b0a3dfe563c,"Hem, Straße vor Schönholz 3, Berlin"
+2026-12-20T18:17:00+01:00,1.739,1.781,1.819,194,e1a15081-257b-9107-e040-0b0a3dfe563c,"Hem, Straße vor Schönholz 3, Berlin"
