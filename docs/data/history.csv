@@ -1,5 +1,4 @@
 ts,min,p25,median,count,cheapest_id,cheapest
-2026-12-09T16:00:00+01:00,1.808,1.919,2.009,198,12e6b614-87d4-4413-afd2-7dd783505ee8,"Hans Engelke Energie OHG, Tempelhofer Weg 10, Berlin"
 2026-12-09T18:00:00+01:00,1.808,1.909,1.919,197,12e6b614-87d4-4413-afd2-7dd783505ee8,"Hans Engelke Energie OHG, Tempelhofer Weg 10, Berlin"
 2026-12-09T20:00:00+01:00,1.808,1.899,1.909,197,12e6b614-87d4-4413-afd2-7dd783505ee8,"Hans Engelke Energie OHG, Tempelhofer Weg 10, Berlin"
 2026-12-09T22:00:00+01:00,1.808,1.869,1.889,189,12e6b614-87d4-4413-afd2-7dd783505ee8,"Hans Engelke Energie OHG, Tempelhofer Weg 10, Berlin"
@@ -210,3 +209,4 @@ ts,min,p25,median,count,cheapest_id,cheapest
 2026-12-23T12:11:00+01:00,1.719,1.999,2.039,197,73f34ee9-64ab-4009-a092-575ce13ce326,"TotalEnergies, Schoeneberger Str 17, Berlin"
 2026-12-23T14:00:00+01:00,1.709,1.959,1.969,197,95bfae72-560c-431f-82a1-6cf73a1ef456,"TotalEnergies, Spaethstr. 158, Berlin"
 2026-12-23T16:00:00+01:00,1.709,1.759,1.789,197,95bfae72-560c-431f-82a1-6cf73a1ef456,"TotalEnergies, Spaethstr. 158, Berlin"
+2026-12-23T16:09:00+01:00,1.709,1.759,1.779,197,95bfae72-560c-431f-82a1-6cf73a1ef456,"TotalEnergies, Spaethstr. 158, Berlin"
