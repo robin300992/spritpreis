@@ -1,5 +1,4 @@
 ts,min,p25,median,count,cheapest_id,cheapest
-2026-12-10T20:00:00+01:00,1.808,1.889,1.899,197,12e6b614-87d4-4413-afd2-7dd783505ee8,"Hans Engelke Energie OHG, Tempelhofer Weg 10, Berlin"
 2026-12-10T22:00:00+01:00,1.808,1.859,1.879,189,12e6b614-87d4-4413-afd2-7dd783505ee8,"Hans Engelke Energie OHG, Tempelhofer Weg 10, Berlin"
 2026-12-11T04:20:00+01:00,1.808,1.869,1.889,103,12e6b614-87d4-4413-afd2-7dd783505ee8,"Hans Engelke Energie OHG, Tempelhofer Weg 10, Berlin"
 2026-12-11T06:00:00+01:00,1.808,1.849,1.869,191,12e6b614-87d4-4413-afd2-7dd783505ee8,"Hans Engelke Energie OHG, Tempelhofer Weg 10, Berlin"
@@ -213,3 +212,4 @@ ts,min,p25,median,count,cheapest_id,cheapest
 2026-12-24T16:00:00+01:00,1.699,1.769,1.789,197,95bfae72-560c-431f-82a1-6cf73a1ef456,"TotalEnergies, Spaethstr. 158, Berlin"
 2026-12-24T18:00:00+01:00,1.699,1.756,1.779,196,95bfae72-560c-431f-82a1-6cf73a1ef456,"TotalEnergies, Spaethstr. 158, Berlin"
 2026-12-24T20:00:00+01:00,1.699,1.749,1.779,196,2d3cf56e-d3a7-4d3f-9469-d1ba249a2fe3,"Sprint, Residenzstr. 79, Berlin"
+2026-12-24T21:35:00+01:00,1.699,1.749,1.779,188,2d3cf56e-d3a7-4d3f-9469-d1ba249a2fe3,"Sprint, Residenzstr. 79, Berlin"
