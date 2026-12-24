@@ -6,14 +6,6 @@
  },
  "decisions": [
   {
-   "ts": "2026-12-10T14:00:00+01:00",
-   "price": 1.808,
-   "kind": "wait",
-   "saving": 0.0486,
-   "target": "2026-12-11T01:00:00+01:00",
-   "evaluated": "zu wenige Messungen"
-  },
-  {
    "ts": "2026-12-10T16:00:00+01:00",
    "price": 1.808,
    "kind": "wait",
@@ -1258,6 +1250,12 @@
    "price": 1.699,
    "kind": "now",
    "saving": 0.044
+  },
+  {
+   "ts": "2026-12-24T15:57:00+01:00",
+   "price": 1.699,
+   "kind": "now",
+   "saving": 0.0319
   }
  ],
  "journal": [
