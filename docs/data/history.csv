@@ -1,6 +1,4 @@
 ts,min,p25,median,count,cheapest_id,cheapest
-2026-12-11T20:00:00+01:00,1.729,1.759,1.779,197,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
-2026-12-11T20:53:00+01:00,1.729,1.759,1.779,196,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
 2026-12-11T22:00:00+01:00,1.719,1.759,1.769,189,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
 2026-12-12T06:00:00+01:00,1.729,1.759,1.779,155,e1a15081-2580-9107-e040-0b0a3dfe563c,"Hem, Attilastr. 124, Berlin"
 2026-12-12T08:00:00+01:00,1.719,1.759,1.769,197,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
@@ -216,3 +214,4 @@ ts,min,p25,median,count,cheapest_id,cheapest
 2026-12-25T16:00:00+01:00,1.699,1.789,1.869,194,474e5046-deaf-4f9b-9a32-9797b778f047,"TotalEnergies, Margarete-Sommer-Str. 2, Berlin"
 2026-12-25T18:00:00+01:00,1.699,1.779,1.789,194,474e5046-deaf-4f9b-9a32-9797b778f047,"TotalEnergies, Margarete-Sommer-Str. 2, Berlin"
 2026-12-25T20:00:00+01:00,1.699,1.769,1.789,194,474e5046-deaf-4f9b-9a32-9797b778f047,"TotalEnergies, Margarete-Sommer-Str. 2, Berlin"
+2026-12-25T21:16:00+01:00,1.699,1.769,1.779,187,474e5046-deaf-4f9b-9a32-9797b778f047,"TotalEnergies, Margarete-Sommer-Str. 2, Berlin"
