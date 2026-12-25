@@ -6,14 +6,6 @@
  },
  "decisions": [
   {
-   "ts": "2026-12-11T06:00:00+01:00",
-   "price": 1.808,
-   "kind": "wait",
-   "saving": 0.0192,
-   "target": "2026-12-11T11:00:00+01:00",
-   "evaluated": "zu wenige Messungen"
-  },
-  {
    "ts": "2026-12-11T08:00:00+01:00",
    "price": 1.769,
    "kind": "wait",
@@ -1242,7 +1234,8 @@
    "ts": "2026-12-24T20:00:00+01:00",
    "price": 1.699,
    "kind": "now",
-   "saving": 0.018
+   "saving": 0.018,
+   "evaluated": "zu wenige Messungen"
   },
   {
    "ts": "2026-12-24T21:35:00+01:00",
@@ -1267,15 +1260,15 @@
    "price": 1.699,
    "kind": "now",
    "saving": 0.0492
+  },
+  {
+   "ts": "2026-12-25T08:00:00+01:00",
+   "price": 1.699,
+   "kind": "now",
+   "saving": 0.0161
   }
  ],
  "journal": [
-  {
-   "ts": "2026-11-24T06:00:00+01:00",
-   "kind": "gelernt",
-   "title": "Regeln angepasst",
-   "text": "„Jetzt tanken“ lag zu 100% richtig, Schwelle wird großzügiger: Günstig-Schwelle 16 % → 18 %."
-  },
   {
    "ts": "2026-11-24T07:31:00+01:00",
    "kind": "push",
@@ -1623,6 +1616,15 @@
    "kind": "push",
    "title": "Super E5 günstig: 1,719 €",
    "text": "TotalEnergies, Argentinische Allee 49, Berlin, Umweg ca. 8 km, spart netto 2,75 € pro Tankfüllung.",
+   "reasoning": "Regelbasiert: günstige Phase: Preis unter der gelernten Schwelle.",
+   "source": "Regeln",
+   "price": 1.699
+  },
+  {
+   "ts": "2026-12-25T08:00:00+01:00",
+   "kind": "push",
+   "title": "Super E5 günstig: 1,719 €",
+   "text": "TotalEnergies, Argentinische Allee 49, Berlin, Umweg ca. 8 km, spart netto 2,25 € pro Tankfüllung.",
    "reasoning": "Regelbasiert: günstige Phase: Preis unter der gelernten Schwelle.",
    "source": "Regeln",
    "price": 1.699
