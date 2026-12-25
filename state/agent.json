@@ -6,13 +6,6 @@
  },
  "decisions": [
   {
-   "ts": "2026-12-11T12:00:00+01:00",
-   "price": 1.719,
-   "kind": "now",
-   "saving": -0.0078,
-   "evaluated": "zu wenige Messungen"
-  },
-  {
    "ts": "2026-12-11T14:00:00+01:00",
    "price": 1.729,
    "kind": "now",
@@ -1233,7 +1226,8 @@
    "ts": "2026-12-25T01:43:00+01:00",
    "price": 1.699,
    "kind": "now",
-   "saving": 0.0441
+   "saving": 0.0441,
+   "evaluated": "zu wenige Messungen"
   },
   {
    "ts": "2026-12-25T06:00:00+01:00",
@@ -1264,18 +1258,15 @@
    "price": 1.699,
    "kind": "now",
    "saving": -0.003
+  },
+  {
+   "ts": "2026-12-25T14:00:00+01:00",
+   "price": 1.699,
+   "kind": "now",
+   "saving": 0.0429
   }
  ],
  "journal": [
-  {
-   "ts": "2026-11-24T07:31:00+01:00",
-   "kind": "push",
-   "title": "Super E5 günstig: 1,809 €",
-   "text": "Star, Königin-Luise-Straße 22a, Berlin, Umweg ca. 6 km, spart netto 4,53 € pro Tankfüllung.",
-   "reasoning": "Regelbasiert: günstige Phase: Preis unter der gelernten Schwelle.",
-   "source": "Regeln",
-   "price": 1.809
-  },
   {
    "ts": "2026-11-24T14:00:00+01:00",
    "kind": "push",
@@ -1623,6 +1614,15 @@
    "kind": "push",
    "title": "Super E5 günstig: 1,719 €",
    "text": "TotalEnergies, Argentinische Allee 49, Berlin, Umweg ca. 8 km, spart netto 2,25 € pro Tankfüllung.",
+   "reasoning": "Regelbasiert: günstige Phase: Preis unter der gelernten Schwelle.",
+   "source": "Regeln",
+   "price": 1.699
+  },
+  {
+   "ts": "2026-12-25T14:00:00+01:00",
+   "kind": "push",
+   "title": "Super E5 günstig: 1,709 €",
+   "text": "TotalEnergies, Argentinische Allee 49, Berlin, Umweg ca. 8 km, spart netto 12,76 € pro Tankfüllung.",
    "reasoning": "Regelbasiert: günstige Phase: Preis unter der gelernten Schwelle.",
    "source": "Regeln",
    "price": 1.699

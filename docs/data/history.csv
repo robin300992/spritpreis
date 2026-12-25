@@ -1,5 +1,4 @@
 ts,min,p25,median,count,cheapest_id,cheapest
-2026-12-11T12:11:00+01:00,1.729,2.079,2.089,198,2ec1170e-d5c1-07d2-a767-a445c441d550,"TopTank, Mariendorfer Damm 341, Berlin"
 2026-12-11T14:00:00+01:00,1.729,2.009,2.019,198,2ec1170e-d5c1-07d2-a767-a445c441d550,"TopTank, Mariendorfer Damm 341, Berlin"
 2026-12-11T16:00:00+01:00,1.729,1.769,1.899,198,2ec1170e-d5c1-07d2-a767-a445c441d550,"TopTank, Mariendorfer Damm 341, Berlin"
 2026-12-11T18:00:00+01:00,1.729,1.759,1.799,197,2ec1170e-d5c1-07d2-a767-a445c441d550,"TopTank, Mariendorfer Damm 341, Berlin"
@@ -215,3 +214,4 @@ ts,min,p25,median,count,cheapest_id,cheapest
 2026-12-25T11:30:00+01:00,1.699,1.749,1.779,194,2d3cf56e-d3a7-4d3f-9469-d1ba249a2fe3,"Sprint, Residenzstr. 79, Berlin"
 2026-12-25T12:00:00+01:00,1.699,1.749,1.779,194,2d3cf56e-d3a7-4d3f-9469-d1ba249a2fe3,"Sprint, Residenzstr. 79, Berlin"
 2026-12-25T12:11:00+01:00,1.709,2.011,2.029,194,474e5046-deaf-4f9b-9a32-9797b778f047,"TotalEnergies, Margarete-Sommer-Str. 2, Berlin"
+2026-12-25T14:00:00+01:00,1.699,1.949,1.959,194,474e5046-deaf-4f9b-9a32-9797b778f047,"TotalEnergies, Margarete-Sommer-Str. 2, Berlin"
