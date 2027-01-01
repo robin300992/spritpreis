@@ -1,5 +1,4 @@
 ts,min,p25,median,count,cheapest_id,cheapest
-2026-12-18T10:00:00+01:00,1.699,1.749,1.769,197,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
 2026-12-18T11:00:00+01:00,1.699,1.749,1.769,197,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
 2026-12-18T11:30:00+01:00,1.699,1.749,1.769,197,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
 2026-12-18T12:00:00+01:00,1.699,1.749,1.769,197,ef0a079d-8e57-46dc-bef4-37da56cf7c1c,"Supermarkt-Tankstelle, Bessemer Str. 57, Berlin"
@@ -226,3 +225,4 @@ ts,min,p25,median,count,cheapest_id,cheapest
 2027-01-01T06:00:00+01:00,1.899,2.039,2.089,130,51863198-2987-48b8-aa2e-dd949bc403dc,"TotalEnergies, Bulgarische Str. 9, Berlin"
 2027-01-01T08:00:00+01:00,1.829,2.019,2.069,193,3cf8cf3f-5d53-40d5-ab3e-31d3a24f90cd,"bft-Tankstelle, Kapweg 2, Berlin"
 2027-01-01T10:00:00+01:00,1.829,2.009,2.059,194,3cf8cf3f-5d53-40d5-ab3e-31d3a24f90cd,"bft-Tankstelle, Kapweg 2, Berlin"
+2027-01-01T11:00:00+01:00,1.908,2.009,2.019,194,12e6b614-87d4-4413-afd2-7dd783505ee8,"Hans Engelke Energie OHG, Tempelhofer Weg 10, Berlin"
