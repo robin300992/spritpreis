@@ -383,7 +383,7 @@ function renderAgent() {
   const pct = (v) => v === null ? "noch zu wenig Daten" : `${Math.round(v * 100)} % richtig`;
   const facts = [
     ["Benachrichtigungen", a.push_enabled ? "aktiv" : "aus", a.push_enabled ? "per ntfy aufs iPhone, max. Anzahl und Ruhezeiten laut config.json" : "Secret NTFY_TOPIC fehlt; Entscheidungen werden nur protokolliert"],
-    ["Entscheidung", a.llm_enabled ? "Claude" : "Regeln", a.llm_enabled ? "Claude wägt Preis, Prognose und Umweg ab; feste Grenzen gegen zu viele Nachrichten gelten trotzdem" : "Secret ANTHROPIC_API_KEY fehlt; feste Regeln entscheiden"],
+    ["Entscheidung", a.llm_enabled ? "Claude" : "Feste Regeln", a.llm_enabled ? "Claude wägt Preis, Prognose und Umweg ab; feste Grenzen gegen zu viele Nachrichten gelten trotzdem" : "Vergleich mit Günstig-Schwelle und Preisprognose"],
     ["Gelernte Günstig-Schwelle", a.threshold_price === null ? "noch offen" : `${plain(a.threshold_price)} €`, `günstigste ${Math.round(P.percentile * 100)} % der letzten 7 Tage`],
     ["Warten lohnt sich ab", `${(P.min_saving * 100).toFixed(1).replace(".", ",")} Cent/l`, `Prognose-Korrektur ${Math.round(P.calib * 100)} %`],
     ["Treffsicherheit „Jetzt tanken“", pct(st.now_hit), `${st.now_n} bewertete Empfehlungen`],
