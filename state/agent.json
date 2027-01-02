@@ -1331,14 +1331,16 @@
    "price": 1.908,
    "kind": "wait",
    "saving": 0.0234,
-   "target": "2027-01-02T09:00:00+01:00"
+   "target": "2027-01-02T09:00:00+01:00",
+   "evaluated": "zu wenige Messungen"
   },
   {
    "ts": "2027-01-01T22:00:00+01:00",
    "price": 1.908,
    "kind": "wait",
    "saving": 0.023,
-   "target": "2027-01-02T10:00:00+01:00"
+   "target": "2027-01-02T10:00:00+01:00",
+   "evaluated": "zu wenige Messungen"
   },
   {
    "ts": "2027-01-02T02:37:00+01:00",
@@ -1365,6 +1367,12 @@
    "price": 1.908,
    "kind": "now",
    "saving": 0.0017
+  },
+  {
+   "ts": "2027-01-02T10:00:00+01:00",
+   "price": 1.908,
+   "kind": "now",
+   "saving": -0.0092
   }
  ],
  "journal": [
